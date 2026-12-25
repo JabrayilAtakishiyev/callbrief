@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Data: real calls, transcripts and phone numbers never go to Git
+data/
+results/
+*.mp3
+*.wav
+*.db
+*.jsonl
+*.zip
+
+# Secrets and local settings
+.env
+.streamlit/secrets.toml
+.vscode/
+.idea/
